@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% block title %}Book Appointment — Simple Hospital{% endblock %}
+{% block content %}
+  <section id="appointment" class="container my-4">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h4 class="card-title">Book an Appointment</h4>
+        <p class="text-muted">Fill details below. This demo stores appointments locally in your browser.</p>
+
+        <form id="appointmentForm" class="row g-3 needs-validation" novalidate>
+          <div class="col-md-6">
+            <label class="form-label required">Patient Name</label>
+            <input type="text" class="form-control" id="patientName" required>
+            <div class="invalid-feedback">Please enter the patient's name.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label required">Phone</label>
+            <input type="tel" class="form-control" id="phone" pattern="[0-9]{10}" required>
+            <div class="invalid-feedback">Enter a 10-digit phone number.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label required">Email</label>
+            <input type="email" class="form-control" id="email" required>
+            <div class="invalid-feedback">Enter a valid email.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label required">Select Doctor</label>
+            <select id="doctor" class="form-select" required>
+              <option value="">-- choose --</option>
+              <option>Dr. Anika Sharma - Cardiologist</option>
+              <option>Dr. Rajesh Kumar - General Physician</option>
+              <option>Dr. Meera Iyer - Pediatrician</option>
+            </select>
+            <div class="invalid-feedback">Please select a doctor.</div>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label required">Appointment Date</label>
+            <input type="date" id="date" class="form-control" required>
+            <div class="invalid-feedback">Pick a date.</div>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label required">Time</label>
+            <select id="time" class="form-select" required>
+              <option value="">-- choose --</option>
+              <option>09:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>02:00 PM</option>
+              <option>03:00 PM</option>
+              <option>04:00 PM</option>
+            </select>
+            <div class="invalid-feedback">Choose a time.</div>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Consultation Type</label>
+            <select id="type" class="form-select">
+              <option>In-person</option>
+              <option>Online (Video)</option>
+            </select>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Reason / Symptoms</label>
+            <textarea id="symptoms" class="form-control" rows="3"></textarea>
+          </div>
+
+          <div class="col-12 d-flex gap-2 justify-content-end">
+            <button type="reset" class="btn btn-outline-secondary">Reset</button>
+            <button type="submit" class="btn btn-primary">Confirm Appointment</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+{% endblock %}

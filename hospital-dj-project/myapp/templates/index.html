@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block title %}Home — Phoenix Hospital{% endblock %}
+{% load static %}
+{% block content %}
+<!-- Hero Section -->
+<section class="hero container my-5 py-4 px-3 rounded shadow-sm text-center" 
+         style="background:linear-gradient(90deg, rgba(13,110,253,0.08), rgba(13,110,253,0.02));">
+  <div class="row align-items-center">
+    <div class="col-md-7 text-md-start text-center">
+      <h1 class="fw-bold text-primary">Welcome to Phoenix Hospital</h1>
+      <p class="lead text-muted">
+        Caring for your health with compassion, trust, and advanced medical expertise.  
+        Book your appointment easily and experience world-class healthcare.
+      </p>
+      <a href="{% url 'appointment' %}" class="btn btn-primary btn-lg mt-2">Book an Appointment</a>
+    </div>
+    <div class="col-md-5 text-center mt-3 mt-md-0">
+      <img src="{% static 'images/Hospital.jpeg' %}" 
+           alt="Hospital Building" 
+           class="img-fluid rounded shadow-sm">
+    </div>
+  </div>
+</section>
+
+<!-- Departments Section -->
+<section class="container my-5">
+  <div class="text-center mb-4">
+    <h3 class="text-primary fw-bold">Our Departments</h3>
+    <p class="text-muted">Expert care across multiple specialties</p>
+  </div>
+  <div class="row text-center g-3">
+    <div class="col-md-3 col-sm-6">
+      <div class="card p-3 shadow-sm h-100">
+        <img src="{% static 'images/Cardiology.jpeg' %}" width="60" class="mx-auto mb-2" alt="Cardiology">
+        <h6 class="fw-bold text-primary">Cardiology</h6>
+        <p class="text-muted small">Advanced care for heart and vascular conditions.</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+      <div class="card p-3 shadow-sm h-100">
+        <img src="{% static 'images/pediatric.jpeg' %}" width="60" class="mx-auto mb-2" alt="Pediatrics">
+        <h6 class="fw-bold text-primary">Pediatrics</h6>
+        <p class="text-muted small">Dedicated care for infants, children, and teens.</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+      <div class="card p-3 shadow-sm h-100">
+        <img src="{% static 'images/Neurology.jpeg' %}" width="60" class="mx-auto mb-2" alt="Neurology">
+        <h6 class="fw-bold text-primary">Neurology</h6>
+        <p class="text-muted small">Diagnosis and treatment of brain and nerve disorders.</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+      <div class="card p-3 shadow-sm h-100">
+        <img src="{% static 'images/general Medicine.jpeg' %}" width="60" class="mx-auto mb-2" alt="General Medicine">
+        <h6 class="fw-bold text-primary">General Medicine</h6>
+        <p class="text-muted small">Comprehensive care for everyday health needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
